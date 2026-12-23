@@ -1,4 +1,4 @@
-# Hi, I'm Thomas 👋
+# Hi, I'm Trix 👋
 
 Computer science engineering student at **Polytech Paris-Saclay** 🇫🇷
 I like building web apps, especially around games and esports.
